@@ -1,16 +1,21 @@
-## Hi there 👋
+# RoRo928971
 
-<!--
-**RoRo928971/RoRo928971** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+HTML・CSS・JavaScriptで、ブラウザからすぐに使えるツールやゲームを作っています。スマホでの入力のしやすさや、次に開いたときに続きから使える仕組みに関心があります。
 
-Here are some ideas to get you started:
+## 代表作
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Stamp｜PDFサインアプリ](https://github.com/RoRo928971/Stamp)
+
+印刷せずにPDFにサインを入れられるツールです。指やマウスで書いたサインをページ上に置き、位置と大きさを調整してPDFとして保存できます。書類の処理はブラウザ内で完結します。
+
+### [CalcKcal｜食事記録アプリ](https://github.com/RoRo928971/CalcKcal)
+
+食事を記録し、カロリーとたんぱく質・脂質・炭水化物のバランスを確認できます。どの画面からでも記録を始められるように、画面下部に共通の記録ボタンを置いています。
+
+### [ほのぼの育成｜ブラウザゲーム](https://github.com/RoRo928971/ikusei)
+
+動物の見た目や性格を選び、少しずつ育てるゲームです。進行状況を端末に保存し、次に開いたときには、離れていた時間に応じて動物の状態が変わります。
+
+## 開発メモ
+
+[ブラウザを閉じたあとも、育成ゲームの時間を進めるには](https://github.com/RoRo928971/RoRo928971/blob/main/offline-growth.md)
